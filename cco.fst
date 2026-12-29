@@ -1,0 +1,63 @@
+BEGIN
+	OUTPUT BLUE;
+	OUTPUT "COVID OPPRESSOR Eliminator"
+	OUTPUT NEWLINE;
+	OUTPUT MAGENTA;
+	OUTPUT "(C) Copyright 2026 Larry B. Daniel, Atlanta Ga."
+	OUTPUT NEWLINE;
+	OUTPUT CLEAR;
+
+	INTEGER RND;
+	INTEGER ACCUMULATOR;
+	INTEGER APPLY;
+
+	INTEGER OUT;
+	OUT := 110000;
+
+	INTEGER OPPRESSOR; 
+	OPPRESSOR := 168;
+ 
+	INTEGER FAITH;
+	FAITH := 61;
+	INTEGER NEWT;
+	NEWT := 50;
+
+S0:	YIELD;
+	ACCUMULATOR := 0;
+
+S1:	YIELD;
+	
+	RND := RANDOM;
+	RND := ROOT;
+
+	IF ACCUMULATOR = 100 THEN JUMP S2; 
+	IF ACCUMULATOR = 160 THEN JUMP S3; 
+	IF RND = 1 THEN	ACCUMULATOR := 100;
+	JUMP S1;
+
+S2:	YIELD;	
+	IF RND = 6 THEN ACCUMULATOR := 160;
+	JUMP S1;
+
+S3:	YIELD;	
+	IF RND = 8 THEN ACCUMULATOR := OPPRESSOR;
+
+	IF ACCUMULATOR = OPPRESSOR THEN 
+	BEGIN
+                INTEGER CASE;
+                CASE := 0;
+S4:             APPLY := 0;
+                TIMED OUT ;
+                IF CASE = 0 THEN APPLY := FAITH;
+                IF CASE = 1 THEN APPLY := OPPRESSOR;
+                IF CASE = 2 THEN APPLY := NEWT;
+                IF CASE = 3 THEN APPLY := FAITH;
+	        TIMED OUT ;
+                APPLY := 0;
+                TIMED OUT ;
+                ACCUMULATOR := 0;
+                CASE := CASE + 1 ;
+		IF CASE < 4 THEN JUMP S4;
+	END
+	JUMP S1;
+END
